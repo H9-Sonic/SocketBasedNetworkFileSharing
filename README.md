@@ -1,6 +1,6 @@
 # SocketBasedNetworkFileSharing
 Project that explores the foundational principles of networked file systems by designing and implementing a socket-based file sharing server using a client-server architecture.
-
+This project was completed by Adeline Melendrez, Nathan Jones, and Daniel Vargas
 Project contains several .py files, client_gui.py, client_network.py, network_metrics.py and server.py
 
 # File Descriptions
